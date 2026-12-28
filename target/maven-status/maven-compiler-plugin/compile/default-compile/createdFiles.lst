@@ -1,0 +1,13 @@
+com\mycompany\ordermanagementsystem\Main.class
+com\mycompany\ordermanagementsystem\CashOnDelivery.class
+com\mycompany\ordermanagementsystem\Store.class
+com\mycompany\ordermanagementsystem\WalletPayment.class
+com\mycompany\ordermanagementsystem\OrderStatus.class
+com\mycompany\ordermanagementsystem\FragileProduct.class
+com\mycompany\ordermanagementsystem\PaymentMethod.class
+com\mycompany\ordermanagementsystem\Order.class
+com\mycompany\ordermanagementsystem\OrderItem.class
+com\mycompany\ordermanagementsystem\CardPayment.class
+com\mycompany\ordermanagementsystem\RegularProduct.class
+com\mycompany\ordermanagementsystem\Product.class
+com\mycompany\ordermanagementsystem\BulkProduct.class
